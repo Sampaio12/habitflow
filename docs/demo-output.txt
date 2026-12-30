@@ -1,0 +1,51 @@
+$ export HABITFLOW_TODAY=2026-12-30   # deterministic "today" for this demo
+$ habitflow --file demo.json add "Read" --description "Read 20 pages" --target 5 --category learning
+Created habit: Read (target 5/week, category learning)
+$ habitflow --file demo.json add "Exercise" --description "30 minutes of movement" --target 4 --category health
+Created habit: Exercise (target 4/week, category health)
+$ habitflow --file demo.json add "Meditate" --target 3 --category health
+Created habit: Meditate (target 3/week, category health)
+$ habitflow --file demo.json checkin "Read" --date 2026-12-28
+Checked in: Read on 2026-12-28
+$ habitflow --file demo.json checkin "Read" --date 2026-12-29
+Checked in: Read on 2026-12-29
+$ habitflow --file demo.json checkin "Read" --date 2026-12-30
+Checked in: Read on 2026-12-30
+$ habitflow --file demo.json checkin "Exercise" --date 2026-12-28
+Checked in: Exercise on 2026-12-28
+$ habitflow --file demo.json checkin "Exercise" --date 2026-12-30
+Checked in: Exercise on 2026-12-30
+$ habitflow --file demo.json checkin "Meditate" --date 2026-12-30
+Checked in: Meditate on 2026-12-30
+$ habitflow --file demo.json list
+Read [learning] target 5/week | check-ins 3 | streak 3 (longest 3) | week 3/5 (60%)
+Exercise [health] target 4/week | check-ins 2 | streak 1 (longest 1) | week 2/4 (50%)
+Meditate [health] target 3/week | check-ins 1 | streak 1 (longest 1) | week 1/3 (33%)
+$ habitflow --file demo.json show "Read"
+Read [learning] target 5/week | check-ins 3 | streak 3 (longest 3) | week 3/5 (60%)
+Description: Read 20 pages
+Created: 2026-12-30
+Check-ins: 2026-12-28, 2026-12-29, 2026-12-30
+$ habitflow --file demo.json stats
+Habits: 3
+Total check-ins: 6
+Best day of week: Wednesday (3)
+Category health: 2 habit(s), 3 check-in(s)
+Category learning: 1 habit(s), 3 check-in(s)
+- Read: 3 check-ins, streak 3/3, week 3/5 (60%), completion 14% (30d)
+- Exercise: 2 check-ins, streak 1/1, week 2/4 (50%), completion 12% (30d)
+- Meditate: 1 check-ins, streak 1/1, week 1/3 (33%), completion 8% (30d)
+$ habitflow --file demo.json export --format md
+# HabitFlow Report
+
+Generated: 2026-12-30
+Habits: 3  
+Total check-ins: 6
+
+Best day of week: Wednesday (3 check-ins)
+
+| Habit | Category | Check-ins | Current streak | Longest streak | Week progress |
+|---|---|---:|---:|---:|---|
+| Read | learning | 3 | 3 | 3 | 3/5 (60%) |
+| Exercise | health | 2 | 1 | 1 | 2/4 (50%) |
+| Meditate | health | 1 | 1 | 1 | 1/3 (33%) |

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "habitflow"
+version = "1.0.0"
+description = "Local-first, offline habit tracker CLI in pure Python (zero dependencies)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio Rego" }]
+requires-python = ">=3.10"
+keywords = ["habit-tracker", "cli", "offline", "local-first", "productivity"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+habitflow = "habitflow.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["habitflow*"]

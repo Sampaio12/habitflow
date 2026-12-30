@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="388" viewBox="0 0 980 388">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<text x="20" y="32" font-family="monospace" font-size="16" fill="#58a6ff" font-weight="bold">HabitFlow 1.0.0 — demo (HABITFLOW_TODAY=2026-12-30)</text>
+<text x="20" y="82" font-family="monospace" font-size="13" fill="#7ee787">$ habitflow --file demo.json list</text>
+<text x="20" y="104" font-family="monospace" font-size="13" fill="#e6edf3">Read [learning] target 5/week | check-ins 3 | streak 3 (longest 3) | week 3/5 (60%)</text>
+<text x="20" y="126" font-family="monospace" font-size="13" fill="#e6edf3">Exercise [health] target 4/week | check-ins 2 | streak 1 (longest 1) | week 2/4 (50%)</text>
+<text x="20" y="148" font-family="monospace" font-size="13" fill="#e6edf3">Meditate [health] target 3/week | check-ins 1 | streak 1 (longest 1) | week 1/3 (33%)</text>
+<text x="20" y="170" font-family="monospace" font-size="13" fill="#7ee787">$ habitflow --file demo.json show &quot;Read&quot;</text>
+<text x="20" y="192" font-family="monospace" font-size="13" fill="#e6edf3">Read [learning] target 5/week | check-ins 3 | streak 3 (longest 3) | week 3/5 (60%)</text>
+<text x="20" y="214" font-family="monospace" font-size="13" fill="#e6edf3">Description: Read 20 pages</text>
+<text x="20" y="236" font-family="monospace" font-size="13" fill="#e6edf3">Created: 2026-12-30</text>
+<text x="20" y="258" font-family="monospace" font-size="13" fill="#e6edf3">Check-ins: 2026-12-28, 2026-12-29, 2026-12-30</text>
+<text x="20" y="280" font-family="monospace" font-size="13" fill="#7ee787">$ habitflow --file demo.json stats</text>
+<text x="20" y="302" font-family="monospace" font-size="13" fill="#e6edf3">Habits: 3</text>
+<text x="20" y="324" font-family="monospace" font-size="13" fill="#e6edf3">Total check-ins: 6</text>
+<text x="20" y="346" font-family="monospace" font-size="13" fill="#e6edf3">Best day of week: Wednesday (3)</text>
+<text x="20" y="368" font-family="monospace" font-size="13" fill="#e6edf3">Category health: 2 habit(s), 3 check-in(s)</text>
+</svg>
