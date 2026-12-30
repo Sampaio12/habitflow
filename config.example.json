@@ -1,0 +1,1 @@
+{"_comment":"HabitFlow has no config file to load; configuration is via CLI flags and environment variables. This file documents them.","data_file":{"cli":"--file /path/to/habits.json","default":"~/.habitflow.json","env":"HABITFLOW_FILE=/path/to/habits.json"},"today_override_for_tests_and_demos":{"env":"HABITFLOW_TODAY=2026-12-30"}}
